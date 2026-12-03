@@ -1,0 +1,14 @@
+# Angular build & cache
+/dist
+/tmp
+/out-tsc
+/.angular/cache
+/coverage
+
+# Dependencies
+/node_modules
+
+# System files
+.DS_Store
+Thumbs.db
+*Zone.Identifier
